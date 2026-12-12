@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171715">
+  <meta name="description" content="Discover stylish and affordable footwear at TRI-NS Shoe Shop. Browse sneakers, casual shoes, sandals and more. Order via WhatsApp.">
+  <title>TRI-NS Shoe Shop | Find Your Fit</title>
+  <link rel="icon" type="image/jpeg" href="images/tri ns logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
+  <script src="products.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#home" aria-label="TRI-NS Foot Hub home">
+      <img class="brand-logo" src="images/tri ns logo.jpeg" alt="TRI-NS Shoe Collection">
+      <span class="brand-copy"><b>TRI-NS</b><small>FOOT HUB</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a><a href="#shop">Shop</a>
+      <a href="#categories">Categories</a><a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="bag-button" id="openCart" aria-label="Open shopping bag">
+      Bag <span id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-photo" role="img" aria-label="A curated shoe collection"></div>
+      <div class="hero-copy">
+        <span class="eyebrow">THE EVERYDAY EDIT</span>
+        <h1>Step into<br><em>your</em> style.</h1>
+        <p>Discover your style. Find your fit. Shop your favourite shoes at TRI-NS.</p>
+        <div class="hero-actions">
+          <a class="button gold" href="#shop">Shop now <span>→</span></a>
+          <a class="light-link" href="#categories">Explore collection ↗</a>
+        </div>
+        <div class="hero-caption">GOOD SHOES. GOOD DAYS.</div>
+      </div>
+      <span class="hero-number">01 <i>/ 03</i></span>
+    </section>
+
+    <section class="trust-row">
+      <div><b>Curated styles</b><small>For every day, every you</small></div>
+      <div><b>Easy ordering</b><small>Checkout on WhatsApp</small></div>
+      <div><b>Made for your move</b><small>Find a pair that fits</small></div>
+      <div><b>Here to help</b><small>Personal customer support</small></div>
+    </section>
+
+    <section class="section categories" id="categories">
+      <div class="section-heading">
+        <div><span class="eyebrow">FIND YOUR PAIR</span><h2>Shop by category</h2></div>
+        <a class="text-link" href="#shop">View all shoes →</a>
+      </div>
+      <div class="category-grid" id="categoryTiles"></div>
+    </section>
+
+    <section class="section featured">
+      <div class="section-heading">
+        <div><span class="eyebrow">THE PAIRS YOU LOVE</span><h2>Featured picks</h2></div>
+        <a class="text-link" href="#shop">Shop the edit →</a>
+      </div>
+      <div class="product-grid" id="featuredGrid"></div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section">
+        <div class="section-heading shop-heading">
+          <div>
+            <span class="eyebrow">THE TRI-NS COLLECTION</span>
+            <h2>Find your new favourite.</h2>
+            <p id="resultCount"></p>
+          </div>
+        </div>
+        <div class="filters">
+          <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Search shoes..."></label>
+          <select id="categoryFilter" aria-label="Filter by category"></select>
+          <select id="priceFilter" aria-label="Filter by price">
+            <option value="">Any price</option>
+            <option value="1500">Under KSh 1,500</option>
+            <option value="1800">Under KSh 1,800</option>
+            <option value="2300">Under KSh 2,300</option>
+          </select>
+          <select id="sizeFilter" aria-label="Filter by available size"><option value="">Any size</option></select>
+          <select id="colorFilter" aria-label="Filter by colour"><option value="">Any colour</option></select>
+          <select id="sortFilter" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+          </select>
+          <button class="clear-button" id="clearFilters">Clear filters</button>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+        <div class="empty-state hidden" id="emptyState">
+          <h3>No shoes found</h3>
+          <p>Try a different search or clear your filters.</p>
+          <button class="button dark" id="emptyClear">Clear filters</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section story" id="about">
+      <div class="story-photo"><span>YOUR EVERYDAY, WELL-PAIRED</span></div>
+      <div>
+        <span class="eyebrow">A LITTLE ABOUT US</span>
+        <h2>Good shoes.<br><em>Good energy.</em></h2>
+        <p>Welcome to TRI-NS SHOE SHOP, your destination for stylish and affordable footwear. We bring you a variety of sneakers, casual shoes, sports shoes, sandals and more. Our goal is to make finding your perfect pair simple, convenient and affordable.</p>
+        <a class="button dark" href="#contact">Get to know us →</a>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div>
+        <span class="eyebrow">LET'S TALK SHOES</span>
+        <h2>Your next favourite pair<br>is a message away.</h2>
+        <p>Questions about a size or style? We’d love to help.</p>
+        <div class="contact-info"><span id="locationText"></span><span id="phoneText"></span></div>
+      </div>
+      <a class="button gold" id="contactWhatsApp" href="#">Chat with us ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home" aria-label="TRI-NS Shoe Shop home">
+      <img class="brand-logo" src="images/tri ns logo.jpeg" alt="TRI-NS Shoe Collection">
+    </a>
+    <p>Step into your style. Find your fit.</p>
+    <nav><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <div class="social-links" id="socialLinks"></div>
+    <small>© <span id="year"></span> TRI-NS SHOE SHOP · MADE FOR EVERYDAY</small>
+  </footer>
+
+  <a class="floating-wa" id="floatingWhatsApp" href="#" aria-label="Contact TRI-NS on WhatsApp">◉ <span>Chat with us</span></a>
+  <div class="scrim hidden" id="scrim"></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-head">
+      <div><span class="eyebrow">YOUR SELECTION</span><h2 id="drawerTitle">Your bag</h2></div>
+      <button class="close-button" id="closeCart" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty hidden" id="cartEmpty">
+      <h3>Your bag is waiting</h3><p>Looks like you haven’t found your pair yet.</p>
+      <button class="button dark" id="continueShopping">Continue shopping</button>
+    </div>
+    <div class="drawer-bottom" id="drawerBottom">
+      <button id="clearCart" class="clear-cart">Clear bag</button>
+      <div class="cart-total"><span>Subtotal</span><strong id="cartTotal">KSh 0</strong></div>
+      <small>Delivery details confirmed over WhatsApp.</small>
+      <button class="button gold full" id="checkoutButton">Checkout via WhatsApp →</button>
+      <button class="back-button" id="backToShop">Continue shopping</button>
+    </div>
+  </aside>
+
+  <dialog class="product-dialog" id="productDialog">
+    <button class="dialog-close" data-close="productDialog" aria-label="Close details">×</button>
+    <div class="dialog-image"><img id="detailImage" alt=""></div>
+    <div class="dialog-copy">
+      <span class="eyebrow" id="detailCategory"></span><h2 id="detailName"></h2>
+      <strong class="detail-price" id="detailPrice"></strong><p id="detailDescription"></p>
+      <div class="option-heading"><b>Select size</b><small>EU sizing</small></div>
+      <div class="size-options" id="sizeOptions"></div>
+      <small class="stock-note">Only sizes marked available can be ordered.</small>
+      <div class="option-heading color-heading"><b>Colour</b><small id="selectedColor"></small></div>
+      <div class="color-options" id="colorOptions"></div>
+      <div class="detail-actions">
+        <div class="quantity"><button id="qtyMinus" aria-label="Decrease quantity">−</button><span id="detailQty">1</span><button id="qtyPlus" aria-label="Increase quantity">+</button></div>
+        <button class="button dark" id="addToCart">Add to bag</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="checkout-dialog" id="checkoutDialog">
+    <button class="dialog-close" data-close="checkoutDialog" aria-label="Close checkout">×</button>
+    <span class="eyebrow">WHATSAPP CHECKOUT</span><h2>Your order details</h2>
+    <p>We’ll prepare your order for WhatsApp. You’ll review it there and press Send to place it.</p>
+    <form id="checkoutForm">
+      <label>Full name<input name="name" autocomplete="name" required></label>
+      <label>Phone number<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>Delivery location<input name="location" autocomplete="street-address" required></label>
+      <label>Additional instructions (optional)<textarea name="notes" rows="3"></textarea></label>
+      <div class="checkout-total"><span>Total</span><strong id="checkoutTotal">KSh 0</strong></div>
+      <button class="button gold full" type="submit">Continue to WhatsApp →</button>
+    </form>
+  </dialog>
+
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+  <noscript>This store needs JavaScript enabled to display products and manage your cart.</noscript>
+</body>
+</html>

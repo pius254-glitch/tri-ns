@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TRI-NS | Admin Dashboard</title>
+  <link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <h2>T·N TRI-NS</h2>
+      <nav class="admin-nav" id="adminNav">
+        <button data-page="overview" class="active">Dashboard Overview</button>
+        <button data-page="products">Products</button>
+        <button data-page="inventory">Inventory Management</button>
+        <button data-page="categories">Categories</button>
+        <button data-page="featured">Featured Picks</button>
+        <button data-page="collection">Find Your New Favourite</button>
+        <button data-page="category-images">Shop by Category Images</button>
+        <button data-page="orders">Orders Management</button>
+        <button data-page="analytics">Sales Analytics</button>
+        <button data-page="settings">Website Settings</button>
+        <button data-page="profile">Admin Profile</button>
+        <button id="logoutButton">Logout</button>
+      </nav>
+    </aside>
+    <main class="admin-main">
+      <header class="admin-topbar"><b id="pageTitle">Dashboard Overview</b><span id="adminName"></span></header>
+      <div class="admin-content" id="adminContent"></div>
+    </main>
+  </div>
+  <div class="toast-admin hidden" id="adminToast"></div>
+  <script src="/admin-dashboard.js"></script>
+</body>
+</html>

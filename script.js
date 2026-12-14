@@ -189,6 +189,7 @@
 
   function matchingProducts(){
     let products = state.products.filter(p =>
+      p.collection !== false &&
       (!state.query || p.name.toLowerCase().includes(state.query.toLowerCase())) &&
       (state.category === "All" || p.category === state.category) &&
       (!state.price || (p.price !== null && p.price <= Number(state.price))) &&

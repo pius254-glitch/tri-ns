@@ -1,24 +1,18 @@
 {
-  "name": "trins-shoe-shop-admin",
+  "name": "trins-shoe-shop",
   "private": true,
   "version": "1.0.0",
-  "description": "TRI-NS Shoe Shop storefront and secure admin dashboard",
+  "description": "TRI-NS Shoe Shop customer storefront",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
-    "seed": "node server.js --seed-only",
-    "setup-admin": "node setup-admin.js"
+    "seed": "node server.js --seed-only"
   },
   "dependencies": {
-    "bcryptjs": "^3.0.2",
     "better-sqlite3": "^13.2.0",
-    "cookie-parser": "^1.4.7",
     "dotenv": "^17.2.3",
     "express": "^5.1.0",
-    "express-rate-limit": "^8.1.0",
-    "express-session": "^1.18.2",
-    "helmet": "^8.1.0",
-    "multer": "^2.0.2"
+    "helmet": "^8.1.0"
   }
 }
